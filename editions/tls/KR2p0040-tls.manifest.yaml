@@ -1,0 +1,36 @@
+canonical_identifier: bkk:krp/KR2p0040/tls/v1
+canonical_location: https://kanripo.org/bkk/KR2p0040/tls/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 楚竹書
+  identifiers:
+    krp: KR2p0040
+  tags:
+    kr-categories: KR2p
+    tls-internal:
+    - tr-en
+    - swl
+  source:
+    repository: tls-texts
+    path: data/tls/KR2p0040.xml
+  edition:
+    short: tls
+assets:
+  parts:
+  - {seq: 1, filename: KR2p0040_001-tls.yaml, hash: 'sha256:28e6cdab4e1c41ca5b8936a7c61adec8734e1b36a5adf3cff898a3fe5f0cd65e'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR2p0040_001-tls.markers.yaml, hash: 'sha256:85607321e436b7f85f6e301bf0991785dd1cf6a9b156caa475178cfcdb57934f'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 2010
+  label: ''
+  type: section
+  level: 1
+hash: sha256:64e7abd45e92b8e6b5aaa2daf8eb19d6f41ed7722c84655d6ad6f7305aa9703f
