@@ -56,7 +56,6 @@ markers:
   - {type: 'tls:seg', offset: 95, content: '', id: KR2p0040_tls_001-2a.8}
   - {type: punctuation, offset: 99, content: ',', id: KR2p0040_tls_001-bkkpn27}
   - {type: 'tls:seg', offset: 99, content: '', id: KR2p0040_tls_001-2a.9}
-  - {type: substitution, offset: 99, original: 癈, replacement: 廢, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0584}}
   - {type: punctuation, offset: 102, content: '[', id: KR2p0040_tls_001-bkkpn28}
   - {type: punctuation, offset: 102, content: ']', id: KR2p0040_tls_001-bkkpn29}
   - {type: xml-element, offset: 102, content: '', id: KR2p0040_tls_001-bkkxmlele4, name: p, role: close, attrs: {source: 'SHANGBO.RONGCHENGSHI 2.9.2 (STRIPS 2-3) JI XUSHENG 2: 104'}}
@@ -286,7 +285,6 @@ markers:
   - {type: 'tls:seg', offset: 624, content: '', id: KR2p0040_tls_001-13a.7}
   - {type: punctuation, offset: 626, content: '[', id: KR2p0040_tls_001-bkkpn116}
   - {type: punctuation, offset: 626, content: ']', id: KR2p0040_tls_001-bkkpn117}
-  - {type: substitution, offset: 626, original: 疋, replacement: 匹, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0036}}
   - {type: punctuation, offset: 627, content: '[', id: KR2p0040_tls_001-bkkpn118}
   - {type: punctuation, offset: 627, content: ']', id: KR2p0040_tls_001-bkkpn119}
   - {type: 'tls:seg', offset: 627, content: '', id: KR2p0040_tls_001-13a.8}
@@ -594,13 +592,11 @@ markers:
   - {type: 'tls:seg', offset: 1335, content: '', id: KR2p0040_tls_001-28a.8}
   - {type: punctuation, offset: 1341, content: ',', id: KR2p0040_tls_001-bkkpn242}
   - {type: 'tls:seg', offset: 1341, content: '', id: KR2p0040_tls_001-28a.9}
-  - {type: substitution, offset: 1341, original: 啟, replacement: 啓, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0402}}
   - {type: xml-element, offset: 1349, content: '', id: KR2p0040_tls_001-bkkxmlele56, name: p, role: close, attrs: {source: 'SHANGBO.RONGCHENGSHI 2.9.28 (STRIPS 33-34) JI XUSHENG 2: 151'}}
   - {type: xml-element, offset: 1349, content: '', id: KR2p0040_tls_001-bkkxmlele57, name: p, role: open, attrs: {source: 'SHANGBO.RONGCHENGSHI 2.9.29 (STRIPS 35A, 36) JI XUSHENG 2: 159'}}
   - {type: page-break, offset: 1349, content: '', id: KR2p0040_tls_001-29a}
   - {type: 'tls:seg', offset: 1349, content: '', id: KR2p0040_tls_001-29a.1}
   - {type: punctuation, offset: 1349, content: '[', id: KR2p0040_tls_001-bkkpn243}
-  - {type: substitution, offset: 1349, original: 啟, replacement: 啓, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0402}}
   - {type: punctuation, offset: 1350, content: ']', id: KR2p0040_tls_001-bkkpn244}
   - {type: punctuation, offset: 1356, content: '{', id: KR2p0040_tls_001-bkkpn245}
   - {type: punctuation, offset: 1357, content: '}', id: KR2p0040_tls_001-bkkpn246}
@@ -619,7 +615,6 @@ markers:
   - {type: 'tls:seg', offset: 1375, content: '', id: KR2p0040_tls_001-29a.6}
   - {type: punctuation, offset: 1380, content: ',', id: KR2p0040_tls_001-bkkpn255}
   - {type: 'tls:seg', offset: 1380, content: '', id: KR2p0040_tls_001-29a.7}
-  - {type: substitution, offset: 1380, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
   - {type: punctuation, offset: 1385, content: ',', id: KR2p0040_tls_001-bkkpn256}
   - {type: 'tls:seg', offset: 1385, content: '', id: KR2p0040_tls_001-29a.8}
   - {type: xml-element, offset: 1393, content: '', id: KR2p0040_tls_001-bkkxmlele58, name: p, role: close, attrs: {source: 'SHANGBO.RONGCHENGSHI 2.9.29 (STRIPS 35A, 36) JI XUSHENG 2: 159'}}
@@ -727,7 +722,6 @@ markers:
   - {type: 'tls:seg', offset: 1619, content: '', id: KR2p0040_tls_001-34a.4}
   - {type: 'tls:seg', offset: 1624, content: '', id: KR2p0040_tls_001-34a.5}
   - {type: 'tls:seg', offset: 1626, content: '', id: KR2p0040_tls_001-34a.6}
-  - {type: substitution, offset: 1627, original: 群, replacement: 群, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4365}}
   - {type: punctuation, offset: 1628, content: ',', id: KR2p0040_tls_001-bkkpn303}
   - {type: 'tls:seg', offset: 1628, content: '', id: KR2p0040_tls_001-34a.7}
   - {type: 'tls:seg', offset: 1630, content: '', id: KR2p0040_tls_001-34a.8}
@@ -735,7 +729,6 @@ markers:
   - {type: punctuation, offset: 1630, content: ']', id: KR2p0040_tls_001-bkkpn305}
   - {type: punctuation, offset: 1632, content: ',', id: KR2p0040_tls_001-bkkpn306}
   - {type: 'tls:seg', offset: 1632, content: '', id: KR2p0040_tls_001-34a.9}
-  - {type: substitution, offset: 1636, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
   - {type: 'tls:seg', offset: 1637, content: '', id: KR2p0040_tls_001-34a.10}
   - {type: 'tls:seg', offset: 1641, content: '', id: KR2p0040_tls_001-34a.11}
   - {type: 'tls:seg', offset: 1650, content: '', id: KR2p0040_tls_001-34a.12}
@@ -917,4 +910,4 @@ markers:
   - {type: punctuation, offset: 2001, content: ), id: KR2p0040_tls_001-bkkpn385}
   - {type: xml-element, offset: 2010, content: '', id: KR2p0040_tls_001-bkkxmlele84, name: p, role: close, attrs: {source: 'SHANGBO.RONGCHENGSHI 2.9.42 (STRIPS 50-52) JI XUSHENG 2: 177'}}
   back: []
-hash: sha256:e1e0daa2b30a7dc103baec2edad0b5d520d77efa83f0ce3230b310f34ef18c90
+hash: sha256:6158fc58d8ee8e492fd53f25ad9f65794177b92c279010387271134c98bac81c

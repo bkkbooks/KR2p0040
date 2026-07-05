@@ -19,9 +19,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR2p0040_001.yaml, hash: 'sha256:46f7b5819fff38f1b636cb4e9b5b3024cb6dd1a27b62ba04d1a20bf98fbed375'}
+  - {seq: 1, filename: KR2p0040_001.yaml, hash: 'sha256:28e6cdab4e1c41ca5b8936a7c61adec8734e1b36a5adf3cff898a3fe5f0cd65e'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR2p0040_001.markers.yaml, hash: 'sha256:e1e0daa2b30a7dc103baec2edad0b5d520d77efa83f0ce3230b310f34ef18c90'}
+  - {seq: 1, role: markers, filename: assets/KR2p0040_001.markers.yaml, hash: 'sha256:6158fc58d8ee8e492fd53f25ad9f65794177b92c279010387271134c98bac81c'}
 table_of_contents:
 - ref:
     seq: 1
@@ -33,9 +33,6 @@ table_of_contents:
   label: ''
   type: section
   level: 1
-hash: sha256:01c5236ec002ffb6a3e30aadf6b5da51a906d0b4de4b108d96c1805f067af743
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:d03213b9af968e092aee83cbe9c0015cf2fe2cf0202aee56aed0bcc9df910280
 editions:
 - short: tls
